@@ -1,0 +1,6 @@
+streamlit==1.25.0
+sentence-transformers
+transformers
+faiss-cpu
+pymupdf
+numpy
